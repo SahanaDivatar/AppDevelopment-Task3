@@ -1,0 +1,19 @@
+{
+  "foods": {
+    "1": {
+      "name": "Egg Biryani",
+      "price": "₹119",
+      "imageUrl": "https://i.postimg.cc/nj4Mqf3L/your-image.jpg"
+    },
+    "2": {
+      "name": "Idalli",
+      "price": "₹40",
+      "imageUrl": "https://i.postimg.cc/7fynvqFK/your-image.jpg"
+    },
+    "3": {
+      "name": "Prawn Yellow Rice",
+      "price": "₹80",
+      "imageUrl": "https://i.postimg.cc/RWhJwp6z/your-image.jpg"
+    }
+  }
+}
